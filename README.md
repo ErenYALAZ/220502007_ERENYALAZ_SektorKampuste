@@ -1,64 +1,104 @@
 <div align="center">
-  <img src="https://img.shields.io/badge/STATUS-COMPLETE-success?style=for-the-badge" alt="Complete" />
-  <h1>🐾 Yapay Zeka Destekli Görüntü Sınıflandırıcı</h1>
-  <p><strong>Derin öğrenme (Deep Learning) tekniklerini kullanan, yüksek doğruluk oranlı bir görüntü tanıma ve sınıflandırma platformu.</strong></p>
+  <img src="https://img.shields.io/badge/YAPAY_ZEKA-DER%C4%B0N_L%C3%96GRENME-red?style=for-the-badge" alt="AI" />
+  <img src="https://img.shields.io/badge/DURUM-TAMAMLANDI-success?style=for-the-badge" alt="Status" />
+  
+  <br>
+  <h1>🐾 Yapay Zeka Destekli Akıllı Görüntü Sınıflandırma Sistemi</h1>
+  <p><strong>Bilgisayarlı Görü (Computer Vision) dünyasına profesyonel bir adım! Derin öğrenme algoritmaları ile eğitilmiş, yüksek hassasiyetli görüntü tanıma platformu.</strong></p>
 
   <img src="https://img.shields.io/badge/Python-3.9+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/TensorFlow-2.x-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/Keras-Latest-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras" />
   <img src="https://img.shields.io/badge/Streamlit-1.x-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Model-CNN-blue?style=for-the-badge" alt="CNN" />
+  <img src="https://img.shields.io/badge/Numpy-Data-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="Numpy" />
 </div>
 
 <br>
 
 ---
 
-## 🇹🇷 Türkçe (Turkish)
+## 📖 Proje Vizyonu ve Amacı
 
-### 📖 Proje Hakkında
-Bu proje, akademik bir çalışma kapsamında geliştirilmiş, karmaşık görüntü setlerini analiz edebilen ve yüksek doğrulukla sınıflandırabilen bir **Yapay Zeka (AI)** uygulamasıdır. Özellikle derin öğrenme mimarilerinden **Evrişimli Sinir Ağları (CNN)** kullanılarak eğitilen model, kullanıcı dostu bir web arayüzü ile sunulmaktadır.
+Bu çalışma, sıradan bir kod projesinden öte, **Yapay Zeka** ve **Derin Öğrenme** prensiplerinin gerçek dünya problemlerine nasıl uyarlanabileceğini kanıtlayan kapsamlı bir sistemdir. Akademik bir disiplinle hazırlanan bu platform; dijital görüntüleri piksellerinden analiz ederek, içerisinde yer alan objeleri (bu projede hayvan sınıfları üzerine odaklanılmıştır) milisaniyeler içinde teşhis edebilme yeteneğine sahiptir. 🚀
 
-### ✨ Öne Çıkan Özellikler
-
-#### 🧠 Gelişmiş Derin Öğrenme Modeli
-- **CNN Mimarisi:** Görüntü özniteliklerini otomatik olarak öğrenen çok katmanlı sinir ağı yapısı.
-- **Yüksek Doğruluk:** Eğitim verileri üzerinde optimize edilmiş, güvenilir tahminleme yeteneği.
-
-#### 🌐 İnteraktif Web Arayüzü
-- **Kolay Kullanım:** Sürükle-bırak yöntemiyle resim yükleme ve anlık analiz.
-- **Canlı Tahmin:** Yüklenen resmin hangi sınıfa ait olduğunu ve doğruluk olasılığını anında gösterme.
-
-#### 🏗️ Uçtan Uca İş Akışı
-- **Eğitim Scriptleri:** Modeli yeniden eğitmek için kullanılan optimize edilmiş Python betikleri.
-- **Hazır Model:** Önceden eğitilmiş `.h5` formatındaki model dosyası ile hızlı başlangıç.
-
-### 🛠️ Teknik Altyapı
-- **Language:** **Python 3.9+** - Veri bilimi ve AI için endüstri standardı.
-- **Core Library:** **TensorFlow & Keras** - Model inşası ve eğitimi için güçlü kütüphaneler.
-- **Web App:** **Streamlit** - Veri odaklı hızlı ve şık web arayüzü.
-- **Data Handling:** Görüntü işleme süreçleri için **NumPy** ve **PIL (Pillow)**.
+Sistem, insan gözünün ayırt edici özelliklerini taklit eden **Evrişimli Sinir Ağları (CNN)** mimarisi üzerine inşa edilmiştir.
 
 ---
 
-## 🌍 English
+## ✨ Sistemin Öne Çıkan Üstün Özellikleri
 
-### 🐾 AI-Powered Image Classifier
-A state-of-the-art **Image Recognition & Classification** platform utilizing **Deep Learning** techniques. Designed to analyze complex image datasets with high precision and provide a seamless user interface for real-time predictions.
+### 🧠 1. Gelişmiş Derin Öğrenme Mimarisi (CNN)
+Sıradan algoritmaların aksine, bu sistem görüntüyü bir bütün olarak değil, katman katman analiz eder:
+- **Öznitelik Çıkarımı (Feature Extraction):** Kenarlar, renkler, dokular ve karmaşık desenler Yapay Zeka tarafından otomatik olarak öğrenilir. 🧩
+- **Yüksek Doğruluk Oranı:** Binlerce görüntü ile yapılan eğitim aşaması sayesinde, karmaşık arka planlarda bile nesneyi başarıyla ayırt eder. 📈
 
-### ✨ Key Features
+### 🌐 2. İnteraktif ve Modern Web Arayüzü (Streamlit)
+Yapay zekanın karmaşık yapısını son kullanıcıya en basit ve şık haliyle sunan bir panel:
+- **Sürükle-Bırak Teknolojisi:** Bilgisayarınızdan herhangi bir resmi kolayca yükleyin. 🖱️
+- **Anlık Analiz:** Resim yüklendiği anda model arka planda çalışmaya başlar ve saniyeler içinde sonucu üretir. ⚡
+- **Olasılık Skorları:** Yapay zekanın sonucundan ne kadar emin olduğunu gösteren "Güven Skoru" (Confidence Score) gösterimi. 🎯
 
-- **🧠 Advanced Deep Learning Model:** Built on a **Convolutional Neural Network (CNN)** architecture for superior feature extraction.
-- **🌐 Interactive Web Experience:** Powered by **Streamlit**, allowing users to upload images and see predictions instantly.
-- **⚡ Real-time Inference:** Fast processing of images to return classification labels and confidence scores.
-- **🏗️ Full Lifecycle Support:** Includes scripts for data preprocessing, model training, and web deployment.
+### 🛡️ 3. Robust Veri İşleme Hattı (Pipeline)
+Verinin ham halinden tahmin aşamasına kadar geçen profesyonel süreç:
+- **Normalizasyon:** Görüntü piksellerinin yapay zekanın anlayacağı dile çevrilmesi (0-1 arası ölçeklendirme). 🔢
+- **Resizing:** Farklı boyutlardaki her türlü görüntüyü modelin standartlarına (örn: 224x224) getiren akıllı ölçekleme. 🖼️
 
-### 🏗️ Technical Implementation
-- **Backend:** **Python 3.9+** with **TensorFlow 2.x** for model training and management.
-- **Interface:** **Streamlit** for a lightweight and intuitive web-based dashboard.
-- **Image Processing:** **Pillow** and **NumPy** for advanced numerical data handling and image manipulation.
+---
+
+## 🛠️ Teknik Teknoloji Yığını (Tech Stack)
+
+Bu proje, sektör standartlarındaki en güçlü kütüphaneler ile donatılmıştır:
+
+- **Python 3.9+:** Projenin ana beyni, yüksek hızlı veri işleme. 🐍
+- **TensorFlow & Keras:** Derin öğrenme modelinin katman katman inşası ve eğitimi için kullanılan endüstri standardı engine. 🔥
+- **Streamlit:** Python kodunu profesyonel bir web uygulamasına dönüştüren modern framework. 💻
+- **NumPy:** Matris tabanlı matematiksel hesaplamalar ve görüntü verisi manipülasyonu. 🧮
+- **PIL (Pillow):** Görüntülerin açılması, işlenmesi ve filtreleme işlemleri için kullanılan temel kütüphane. 📷
+
+---
+
+## 🗂️ Proje Dosya Yapısı ve İçerik
+
+| Dosya / Klasör | Açıklama |
+| :--- | :--- |
+| 📂 **Data/** | Modelin eğitimi için kullanılan devasa görüntü veri seti (Dataset). |
+| 📄 **app.py** | Sistemin kalbi olan web arayüzü ve tahmin motorunun çalıştığı ana dosya. |
+| 📄 **train_model.py** | Yapay zekanın "öğrenme" sürecini gerçekleştiren, CNN katmanlarının tanımlandığı eğitim scripti. |
+| 🧠 **animal_model.h5** | Eğitilmiş, zekası dondurulmuş ve kullanıma hazır final yapay zeka modeli. |
+| 📄 **requirements.txt** | Sistemin çalışması için gerekli olan tüm kütüphanelerin listesi. |
+
+---
+
+## 🚀 Nasıl Çalıştırılır?
+
+Projeyi kendi bilgisayarınızda test etmek için aşağıdaki adımları izleyebilirsiniz:
+
+1. **Gerekli Kütüphaneleri Yükleyin:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+2. **Web Uygulamasını Başlatın:**
+   ```bash
+   streamlit run app.py
+   ```
+
+3. **Kullanın:** Açılan tarayıcı ekranına bir resim yükleyin ve yapay zekanın gücüne tanık olun! 🌟
+
+---
+
+## 🦁 Sınıflandırılan Hayvanlar ve İkonlar
+Modelimiz şu an için şu canlıları yüksek doğrulukla tanıyabilmektedir:
+- 🐕 **Köpek (Dog)**
+- 🐈 **Kedi (Cat)**
+- 🐼 **Panda**
+- 🐎 **At (Horse)**
+- 🐘 **Fil (Elephant)**
+- ...ve daha fazlası!
 
 ---
 
 <div align="center">
-<sub>Made with ❤️ by <a href="https://github.com/ErenYALAZ">ErenYALAZ</a></sub>
+  <p><strong>Bu proje, geleceğin teknolojisi olan Yapay Zeka'nın sınırsız gücünü temsil etmektedir.</strong></p>
+  <sub>Geliştirici: <a href="https://github.com/ErenYALAZ">ErenYALAZ</a> | © 2024</sub>
 </div>
